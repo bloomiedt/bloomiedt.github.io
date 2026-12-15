@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  // GitHub Pages serves the site from /<repository name>/
-  base: '/bloomie/',
+  // The repository is <account>.github.io, so GitHub Pages serves it from the root
+  base: '/',
   plugins: [react()],
 })

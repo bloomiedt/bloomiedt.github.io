@@ -42,13 +42,6 @@ export const labels = {
   photo: "foto:",
   carousel: "carrossel",
   goToCover: "Ir para o cover",
-  developedWith: "Desenvolvido com",
-  developerLink: "GitHub de",
-};
-
-export const developer = {
-  name: "@gabbiefl",
-  url: "https://github.com/gabbiefl",
 };
 
 export const socials: SocialLink[] = [

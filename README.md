@@ -7,6 +7,8 @@
 
 Linktree com redes sociais e k-covers.
 
+**[bloomiedt.github.io](https://bloomiedt.github.io)**
+
 ![React](https://img.shields.io/badge/React_19-ff72a7?style=for-the-badge&logo=react&logoColor=4a1830)
 ![TypeScript](https://img.shields.io/badge/TypeScript-c4df76?style=for-the-badge&logo=typescript&logoColor=4a1830)
 ![Vite](https://img.shields.io/badge/Vite-4a1830?style=for-the-badge&logo=vite&logoColor=fff4de)

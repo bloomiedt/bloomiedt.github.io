@@ -4,8 +4,8 @@ import LinktreePage from './pages/LinktreePage.tsx'
 function AppRoutes() {
   return (
     <Routes>
-      <Route path="/links" element={<LinktreePage />} />
-      <Route path="*" element={<Navigate to="/links" replace />} />
+      <Route path="/" element={<LinktreePage />} />
+      <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   )
 }

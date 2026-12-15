@@ -5,7 +5,7 @@ import CheckerStrip from '../components/CheckerStrip.tsx'
 import CoversSection from '../components/CoversSection.tsx'
 import Footer from '../components/Footer.tsx'
 import SocialLinks from '../components/SocialLinks.tsx'
-import { covers, developer, labels, profile, socials } from '../data/linktree.ts'
+import { covers, labels, profile, socials } from '../data/linktree.ts'
 import styles from './LinktreePage.module.css'
 
 function LinktreePage() {
@@ -17,7 +17,7 @@ function LinktreePage() {
         <Avatar {...profile.logo} />
         <SocialLinks links={socials} label={labels.socialsNav} />
         <CoversSection covers={covers} allCoversUrl={profile.allCoversUrl} />
-        <Footer name={profile.name} developer={developer} />
+        <Footer name={profile.name} />
       </main>
       <CheckerStrip />
     </div>
