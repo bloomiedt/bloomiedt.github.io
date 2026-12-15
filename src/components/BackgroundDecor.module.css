@@ -1,0 +1,81 @@
+/* Anchored to the content column, not to the window */
+.layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  pointer-events: none;
+}
+
+.layer > svg {
+  position: absolute;
+}
+
+.halftoneTop,
+.halftoneBottom {
+  width: 181px;
+  height: 164px;
+  opacity: 0.45;
+  rotate: -12deg;
+}
+
+.halftoneTop {
+  top: 329px;
+  left: -56px;
+}
+
+.halftoneBottom {
+  top: 596px;
+  right: -82px;
+}
+
+/* Measured from the bottom of the banner, which would otherwise cover them */
+.blurStar {
+  top: calc(var(--banner-h) + 10px);
+  right: 16px;
+  width: 70px;
+  height: 71px;
+  fill: var(--color-green);
+  stroke: var(--color-green);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  filter: blur(3px);
+  opacity: 0.4;
+  rotate: 14deg;
+}
+
+.plus {
+  top: calc(var(--banner-h) + 66px);
+  right: 17px;
+  width: 12px;
+  height: 12px;
+  stroke: var(--color-pink);
+  stroke-width: 5;
+  stroke-linecap: round;
+  opacity: 0.35;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .layer > svg {
+    animation: float 7s ease-in-out infinite alternate;
+  }
+
+  .layer > .halftoneBottom {
+    animation-delay: -3s;
+  }
+
+  .layer > .blurStar {
+    animation-delay: -5s;
+  }
+
+  .layer > .plus {
+    animation-duration: 5s;
+  }
+
+  @keyframes float {
+    to {
+      translate: 0 -10px;
+    }
+  }
+}

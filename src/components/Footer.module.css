@@ -1,0 +1,83 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding: 40px 0 20px;
+  font-size: 13px;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  opacity: 0.75;
+}
+
+.signature {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  font-size: 11px;
+  opacity: 0.65;
+}
+
+/* 24px touch target around a small glyph, without making the line taller */
+.heart {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-block: -4px;
+  /* The hover circle is 18px; the padding keeps the 24px target */
+  padding: 3px;
+  background-clip: content-box;
+  border-radius: 50%;
+  font-size: 13px;
+}
+
+/* Hovering the line, or focusing the link, lights up the heart */
+.signature:hover,
+.signature:focus-within {
+  opacity: 0.85;
+}
+
+.signature:hover .heart,
+.heart:focus-visible {
+  background-color: color-mix(in srgb, var(--color-pink) 30%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .footer {
+    animation: rise var(--enter-duration) var(--ease-soft) 0.56s backwards;
+  }
+
+  .signature {
+    transition: opacity 0.3s;
+  }
+
+  .heart {
+    transition: background-color 0.3s;
+  }
+
+  .signature:hover .heart,
+  .heart:focus-visible {
+    animation: beat 0.6s ease-in-out;
+  }
+
+  @keyframes beat {
+    50% {
+      scale: 1.1;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      translate: 0 16px;
+    }
+  }
+}

@@ -1,0 +1,32 @@
+.avatar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  margin: var(--avatar-overlap) 0 0;
+  border: 3px solid var(--color-cream);
+  border-radius: 50%;
+  background: var(--color-green);
+  box-shadow: var(--shadow-avatar);
+}
+
+.logo {
+  width: 86px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .avatar {
+    animation: pop var(--enter-duration) var(--ease-soft) 0.1s backwards;
+  }
+
+  @keyframes pop {
+    from {
+      opacity: 0;
+      scale: 0.85;
+    }
+  }
+}

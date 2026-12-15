@@ -1,0 +1,48 @@
+/* Design tokens */
+:root {
+  /* Brand */
+  --color-pink: #ff72a7;
+  --color-cream: #fff4de;
+  --color-green: #c4df76;
+  --color-plum: #4a1830;
+
+  /* Derived */
+  --color-border: rgba(74, 24, 48, 0.18);
+  --color-border-strong: rgba(74, 24, 48, 0.32);
+  --color-thumb: #f6e3d9;
+  --color-banner-fallback: #e9d6cf;
+  --color-dot-inactive: rgba(74, 24, 48, 0.25);
+  --color-scrim: rgba(0, 0, 0, 0.5);
+
+  /* Typography */
+  --font-body: 'Fredoka', system-ui, sans-serif;
+
+  /* Radius */
+  --radius-pill: 999px;
+  --radius-card: 26px;
+  --radius-thumb: 14px;
+
+  /* Layout */
+  --page-x: 24px;
+  --content-max: 440px;
+  --banner-h: 230px;
+  --avatar-size: 124px;
+  --avatar-overlap: -72px;
+  --gap-block: 28px;
+  --gap-links: 12px;
+  --card-w: 236px;
+
+  /* Motion */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --enter-duration: 0.7s;
+
+  /* Shadows */
+  --shadow-avatar: 0 6px 18px rgba(74, 24, 48, 0.14);
+}
+
+/* Wider than the content column: taller banner */
+@media (min-width: 441px) {
+  :root {
+    --banner-h: 280px;
+  }
+}

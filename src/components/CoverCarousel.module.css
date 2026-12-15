@@ -1,0 +1,14 @@
+.track {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  padding: 4px 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: 14px;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,80 @@
+.button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 58px;
+  padding: 0 20px 0 8px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-cream);
+  font-size: 16px;
+  font-weight: 500;
+  transition:
+    transform 0.25s var(--ease-soft),
+    border-color 0.25s;
+}
+
+.button:hover,
+.button:active {
+  border-color: var(--color-border-strong);
+  transform: translateY(-1px);
+}
+
+.badge {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.instagram {
+  background: var(--color-pink);
+}
+
+.youtube {
+  background: var(--color-green);
+}
+
+.tiktok {
+  background: var(--color-plum);
+  color: var(--color-cream);
+}
+
+.label {
+  flex: 1;
+}
+
+.arrow {
+  flex-shrink: 0;
+  opacity: 0.6;
+  transition:
+    translate 0.25s var(--ease-soft),
+    opacity 0.25s;
+}
+
+.button:hover .arrow,
+.button:focus-visible .arrow {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .arrow {
+    transition: none;
+  }
+
+  .button:hover,
+  .button:active {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .button:hover .arrow,
+  .button:focus-visible .arrow {
+    translate: 2px -2px;
+  }
+}

@@ -1,0 +1,38 @@
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.dot::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--color-dot-inactive);
+}
+
+.dot[aria-current='true']::before {
+  width: 18px;
+  background: var(--color-plum);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dot::before {
+    transition:
+      width 0.3s var(--ease-soft),
+      background-color 0.3s;
+  }
+}

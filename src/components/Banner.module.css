@@ -1,0 +1,61 @@
+.banner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: var(--banner-h);
+  overflow: hidden;
+  background: var(--color-banner-fallback);
+}
+
+/* Zoomed crop that keeps the event watermark out of the frame */
+.photo {
+  position: absolute;
+  top: 0;
+  left: -21.5%;
+  width: 121.5%;
+  max-width: none;
+  translate: 0 -20.9%;
+}
+
+.fade {
+  position: absolute;
+  inset: auto 0 0;
+  height: 70px;
+  background: linear-gradient(180deg, transparent, var(--color-cream));
+}
+
+.credit {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--color-scrim);
+  color: var(--color-cream);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 441px) {
+  .photo {
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 62% 28%;
+    translate: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .photo {
+    animation: settle 1.6s var(--ease-soft) backwards;
+  }
+
+  @keyframes settle {
+    from {
+      opacity: 0;
+      scale: 1.06;
+    }
+  }
+}
