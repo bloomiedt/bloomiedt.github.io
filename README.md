@@ -1,42 +1,21 @@
-# BLOOMiE
+<div align="center">
 
-Website for BLOOMiE, a dance cover group from Porto Alegre, Brazil: for now only a linktree at `/links`; every other path redirects to it.
+<img src="public/img/bloomie-logo.png" alt="Logo BLOOMiE" width="180" />
 
-## Stack
+# 🌸 BLOOMiE Dance Team 🌸
 
-React, React Router, TypeScript and Vite. Requires Node.js 22.22 or newer.
 
-## Getting started
+Linktree com redes sociais e k-covers.
 
-```bash
-npm install
-npm run dev
-```
+![React](https://img.shields.io/badge/React_19-ff72a7?style=for-the-badge&logo=react&logoColor=4a1830)
+![TypeScript](https://img.shields.io/badge/TypeScript-c4df76?style=for-the-badge&logo=typescript&logoColor=4a1830)
+![Vite](https://img.shields.io/badge/Vite-4a1830?style=for-the-badge&logo=vite&logoColor=fff4de)
+![React Router](https://img.shields.io/badge/React_Router-ff72a7?style=for-the-badge&logo=reactrouter&logoColor=4a1830)
+![CSS Modules](https://img.shields.io/badge/CSS_Modules-c4df76?style=for-the-badge&logo=cssmodules&logoColor=4a1830)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-4a1830?style=for-the-badge&logo=githubpages&logoColor=fff4de)
 
-| Script            | Description                         |
-| ----------------- | ----------------------------------- |
-| `npm run dev`     | Start the development server        |
-| `npm run build`   | Type-check and build for production |
-| `npm run lint`    | Run ESLint                          |
-| `npm run preview` | Preview the production build        |
+---
 
-## Editing content
+Desenvolvido com [♡](https://github.com/gabbiefl)
 
-Links, covers and labels are in [src/data/linktree.ts](src/data/linktree.ts).
-
-To add a cover, save a 16:9 image (about 720 px wide) in `public/img/covers/` and add an entry at the top of `covers`. The first entry gets the "NOVO" badge.
-
-## Deploying
-
-`npm run build` writes the site to `dist/`. The host must serve `index.html` for every path, so that opening `/links` directly works.
-
-## Structure
-
-```
-public/img/      Logo, banner and cover thumbnails
-src/components/  One component per file, with its CSS Module
-src/data/        Editable content (links, covers, labels)
-src/pages/       One component per route
-src/styles/      Design tokens and global styles
-src/routes.tsx   Route definitions
-```
+</div>

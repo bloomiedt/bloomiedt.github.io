@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/assetUrl.ts'
 import styles from './Avatar.module.css'
 
 interface AvatarProps {
@@ -8,7 +9,7 @@ interface AvatarProps {
 function Avatar({ src, alt }: AvatarProps) {
   return (
     <h1 className={styles.avatar}>
-      <img className={styles.logo} src={src} alt={alt} />
+      <img className={styles.logo} src={assetUrl(src)} alt={alt} />
     </h1>
   )
 }

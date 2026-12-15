@@ -1,5 +1,6 @@
 import type { Cover } from '../data/linktree.ts'
 import { labels } from '../data/linktree.ts'
+import { assetUrl } from '../utils/assetUrl.ts'
 import styles from './CoverCard.module.css'
 import Icon from './Icon.tsx'
 
@@ -17,7 +18,7 @@ function CoverCard({ cover, isNew }: CoverCardProps) {
         {/* A missing thumbnail leaves only the placeholder color */}
         <img
           className={styles.thumbnail}
-          src={cover.thumbnail}
+          src={assetUrl(cover.thumbnail)}
           alt=""
           loading="lazy"
           onError={(event) => {
